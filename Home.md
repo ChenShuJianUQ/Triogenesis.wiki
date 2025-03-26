@@ -21,7 +21,7 @@ This wiki is a collaborative space for exploring, expanding, and connecting Trio
 - **15SF**: The first closed straint frame, encoding mass-like properties and isotropic closure.
 - **173SF**: The recurrence horizon beyond which straint structures become unrelatable in space-time, associated with observer structure.
 - **Closed-form Equation**:
-  \[ S_{n,m} = \frac{4\pi}{3} \left(\frac{3}{2}\right)^n g(u)^m \]
+ Sₙ,ₘ = (4π / 3) · (3/2)ⁿ · g(u)ᵐ
 
 ---
 
